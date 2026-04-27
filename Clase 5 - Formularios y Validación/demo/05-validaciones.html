@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Demo 05 · Validaciones manuales</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 480px; margin: 40px auto; padding: 0 20px; color: #222; }
+    h1 { color: #11111E; }
+    form { display: flex; flex-direction: column; gap: 4px; }
+    input { padding: 8px 10px; font-size: 16px; border: 1px solid #ccc; border-radius: 6px; }
+    button { padding: 10px; font-size: 16px; background: #11111E; color: white; border: 0; border-radius: 6px; cursor: pointer; margin-top: 12px; }
+    .error { color: #c0392b; font-size: 13px; min-height: 18px; margin-bottom: 8px; }
+    .exito { color: #2ecc71; font-weight: bold; margin-top: 12px; }
+  </style>
+</head>
+<body>
+  <h1>05 · Validaciones manuales</h1>
+  <p>Reglas con if/else antes de aceptar los datos.</p>
+
+  <form id="miForm" novalidate>
+    <input type="text" id="nombre" placeholder="Nombre">
+    <span class="error" id="errorNombre"></span>
+
+    <input type="text" id="email" placeholder="Email">
+    <span class="error" id="errorEmail"></span>
+
+    <input type="password" id="password" placeholder="Contraseña (min 8)">
+    <span class="error" id="errorPassword"></span>
+
+    <button type="submit">Enviar</button>
+  </form>
+
+  <p id="exito" class="exito"></p>
+
+  <script src="./05-validaciones.js"></script>
+</body>
+</html>

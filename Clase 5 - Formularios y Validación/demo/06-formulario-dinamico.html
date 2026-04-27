@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Demo 06 · Formulario dinámico</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 640px; margin: 40px auto; padding: 0 20px; color: #222; }
+    h1 { color: #11111E; }
+    form { display: flex; flex-direction: column; gap: 4px; background: #f7f7fa; padding: 20px; border-radius: 10px; }
+    input, textarea { padding: 8px 10px; font-size: 16px; border: 1px solid #ccc; border-radius: 6px; font-family: inherit; }
+    textarea { min-height: 80px; resize: vertical; }
+    button { padding: 10px; font-size: 16px; background: #11111E; color: white; border: 0; border-radius: 6px; cursor: pointer; margin-top: 8px; }
+    .error { color: #c0392b; font-size: 13px; min-height: 16px; margin-bottom: 6px; }
+    ul#lista { list-style: none; padding: 0; margin-top: 24px; display: flex; flex-direction: column; gap: 10px; }
+    li.tarjeta {
+      background: white;
+      border: 1px solid #e4e4ea;
+      border-left: 4px solid #11111E;
+      padding: 12px 14px;
+      border-radius: 6px;
+    }
+    li.tarjeta h3 { margin: 0 0 4px; font-size: 16px; }
+    li.tarjeta small { color: #666; }
+    li.tarjeta p { margin: 6px 0 0; }
+  </style>
+</head>
+<body>
+  <h1>06 · Formulario dinámico</h1>
+  <p>Captura → valida → muestra en el DOM. Sin recargar.</p>
+
+  <form id="miForm" novalidate>
+    <input type="text" id="nombre" placeholder="Nombre">
+    <span class="error" id="errorNombre"></span>
+
+    <input type="text" id="email" placeholder="Email">
+    <span class="error" id="errorEmail"></span>
+
+    <textarea id="mensaje" placeholder="Tu mensaje..."></textarea>
+    <span class="error" id="errorMensaje"></span>
+
+    <button type="submit">Enviar</button>
+  </form>
+
+  <h2>Mensajes recibidos</h2>
+  <ul id="lista"></ul>
+
+  <script src="./06-formulario-dinamico.js"></script>
+</body>
+</html>

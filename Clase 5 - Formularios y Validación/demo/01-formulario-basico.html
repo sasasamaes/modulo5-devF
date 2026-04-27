@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Demo 01 · Formulario básico</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 480px; margin: 40px auto; padding: 0 20px; color: #222; }
+    h1 { color: #11111E; }
+    form { display: flex; flex-direction: column; gap: 12px; }
+    label { display: flex; flex-direction: column; gap: 4px; font-size: 14px; }
+    input { padding: 8px 10px; font-size: 16px; border: 1px solid #ccc; border-radius: 6px; }
+    button { padding: 10px; font-size: 16px; background: #11111E; color: white; border: 0; border-radius: 6px; cursor: pointer; }
+    button:hover { background: #333; }
+    .pista { font-size: 13px; color: #666; margin-top: 16px; }
+  </style>
+</head>
+<body>
+  <h1>01 · Formulario básico</h1>
+  <p>Estructura HTML mínima — todavía sin JS. Abre la consola (F12) y observa qué pasa al presionar "Enviar".</p>
+
+  <form id="miForm">
+    <label>
+      Nombre
+      <input type="text" id="nombre" placeholder="Tu nombre">
+    </label>
+    <label>
+      Email
+      <input type="text" id="email" placeholder="tucorreo@mail.com">
+    </label>
+    <button type="submit">Enviar</button>
+  </form>
+
+  <p class="pista">
+    💡 Observa: al presionar "Enviar" la página se recarga y los datos se van en la URL (o desaparecen).
+    Sin JS, el navegador manda solo. En el siguiente demo tomamos el control.
+  </p>
+</body>
+</html>

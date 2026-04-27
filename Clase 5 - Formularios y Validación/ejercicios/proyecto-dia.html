@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Proyecto del día · Clase 5</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 640px; margin: 40px auto; padding: 0 20px; color: #222; background: #fafafc; }
+    h1 { color: #11111E; margin-bottom: 4px; }
+    .sub { color: #666; margin-top: 0; margin-bottom: 24px; }
+
+    form { display: flex; flex-direction: column; gap: 4px; background: white; padding: 20px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
+    input, textarea {
+      padding: 10px 12px;
+      font-size: 16px;
+      border: 1px solid #d0d0d8;
+      border-radius: 6px;
+      font-family: inherit;
+    }
+    textarea { min-height: 90px; resize: vertical; }
+    input:focus, textarea:focus { outline: 2px solid #11111E; border-color: transparent; }
+    button {
+      padding: 11px;
+      font-size: 16px;
+      background: #11111E;
+      color: white;
+      border: 0;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 12px;
+    }
+    button:hover { background: #333; }
+
+    .error { color: #c0392b; font-size: 13px; min-height: 16px; margin-bottom: 8px; }
+
+    h2 { margin-top: 36px; color: #11111E; }
+
+    ul#lista { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 10px; margin-top: 12px; }
+    li.tarjeta {
+      background: white;
+      border: 1px solid #e4e4ea;
+      border-left: 4px solid #11111E;
+      padding: 14px 16px;
+      border-radius: 6px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.03);
+    }
+    li.tarjeta h3 { margin: 0 0 2px; font-size: 16px; }
+    li.tarjeta small { color: #666; }
+    li.tarjeta p { margin: 8px 0 0; line-height: 1.45; }
+
+    .vacio { color: #999; font-style: italic; text-align: center; padding: 24px; }
+  </style>
+</head>
+<body>
+
+  <h1>📬 Libro de mensajes</h1>
+  <p class="sub">Proyecto del día · Clase 5 — Formularios y Validación</p>
+
+  <form id="miForm" novalidate>
+    <input type="text" id="nombre" placeholder="Tu nombre">
+    <span class="error" id="errorNombre"></span>
+
+    <input type="text" id="email" placeholder="tucorreo@mail.com">
+    <span class="error" id="errorEmail"></span>
+
+    <textarea id="mensaje" placeholder="Escribe tu mensaje..."></textarea>
+    <span class="error" id="errorMensaje"></span>
+
+    <button type="submit">Enviar mensaje</button>
+  </form>
+
+  <h2>Mensajes recibidos</h2>
+  <ul id="lista">
+    <li class="vacio">(los mensajes aparecerán aquí)</li>
+  </ul>
+
+  <script src="./proyecto-dia.js"></script>
+</body>
+</html>

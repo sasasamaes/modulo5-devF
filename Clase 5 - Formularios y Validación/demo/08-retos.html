@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Demo 08 · Retos avanzados</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 640px; margin: 40px auto; padding: 0 20px; color: #222; }
+    h1 { color: #11111E; }
+    h2 { margin-top: 32px; border-left: 3px solid #c0392b; padding-left: 10px; }
+    form { display: flex; flex-direction: column; gap: 8px; background: #f7f7fa; padding: 16px; border-radius: 8px; }
+    input { padding: 6px 8px; font-size: 15px; border: 1px solid #ccc; border-radius: 4px; }
+    button { padding: 8px; background: #11111E; color: white; border: 0; border-radius: 4px; cursor: pointer; }
+    ul { list-style: none; padding: 0; }
+    li { background: white; padding: 8px 10px; border: 1px solid #e4e4ea; border-radius: 4px; margin-top: 6px; display: flex; justify-content: space-between; align-items: center; }
+    li button { background: #c0392b; padding: 4px 10px; font-size: 13px; }
+    .contador { font-weight: bold; color: #11111E; }
+    .error { color: #c0392b; font-size: 13px; min-height: 16px; }
+    .hint { color: #666; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <h1>08 · Retos avanzados</h1>
+  <p>4 retos para los que terminaron el proyecto rápido. Todo en <code>08-retos.js</code>.</p>
+
+  <!-- Reto 1: localStorage -->
+  <h2>Reto 1 · localStorage persistente</h2>
+  <p class="hint">Guarda la lista en <code>localStorage</code> y recárgala al abrir la página.</p>
+  <p>Tareas guardadas (<span class="contador" id="contador1">0</span>):</p>
+  <form id="form1">
+    <input type="text" id="input1" placeholder="Nueva tarea">
+    <button type="submit">Agregar</button>
+  </form>
+  <ul id="lista1"></ul>
+
+  <!-- Reto 2: contador en vivo -->
+  <h2>Reto 2 · Contador en vivo</h2>
+  <p class="hint">Actualiza el contador cada vez que agregas o borras un elemento.</p>
+  <!-- (usa el mismo form del Reto 1 — el contador ya está arriba) -->
+
+  <!-- Reto 3: regex para email -->
+  <h2>Reto 3 · Validar email con regex</h2>
+  <p class="hint">Usa una expresión regular más seria que <code>includes("@")</code>.</p>
+  <form id="form3">
+    <input type="text" id="input3" placeholder="Email">
+    <button type="submit">Validar</button>
+  </form>
+  <p class="error" id="error3"></p>
+
+  <!-- Reto 4: input que se valida mientras escribes -->
+  <h2>Reto 4 · Validar mientras escribes</h2>
+  <p class="hint">Usa el evento <code>input</code> en vez de <code>submit</code>.</p>
+  <form id="form4">
+    <input type="text" id="input4" placeholder="Mínimo 5 letras">
+    <button type="submit">Enviar</button>
+  </form>
+  <p class="error" id="feedback4"></p>
+
+  <script src="./08-retos.js"></script>
+</body>
+</html>

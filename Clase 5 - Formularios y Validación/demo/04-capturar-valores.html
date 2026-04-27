@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Demo 04 · Capturar valores</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 480px; margin: 40px auto; padding: 0 20px; color: #222; }
+    h1 { color: #11111E; }
+    form { display: flex; flex-direction: column; gap: 12px; }
+    input { padding: 8px 10px; font-size: 16px; border: 1px solid #ccc; border-radius: 6px; }
+    button { padding: 10px; font-size: 16px; background: #11111E; color: white; border: 0; border-radius: 6px; cursor: pointer; }
+    pre { background: #f3f3f6; padding: 12px; border-radius: 6px; font-size: 14px; min-height: 40px; }
+  </style>
+</head>
+<body>
+  <h1>04 · Capturar valores</h1>
+  <p>Leemos cada input con <code>.value</code> y mostramos los datos en la consola y en pantalla.</p>
+
+  <form id="miForm">
+    <input type="text" id="nombre" name="nombre" placeholder="Nombre">
+    <input type="text" id="email" name="email" placeholder="Email">
+    <input type="number" id="edad" name="edad" placeholder="Edad">
+    <button type="submit">Enviar</button>
+  </form>
+
+  <h3>Resultado:</h3>
+  <pre id="salida">(envía el form para ver los datos)</pre>
+
+  <script src="./04-capturar-valores.js"></script>
+</body>
+</html>

@@ -22,7 +22,6 @@ function obtenerUsuario() {
 }
 
 saludar("Ana", obtenerUsuario());
-
 despedir()
 
 // Salida:

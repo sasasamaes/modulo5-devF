@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Demo 02 · addEventListener</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 480px; margin: 40px auto; padding: 0 20px; color: #222; }
+    h1 { color: #11111E; }
+    form { display: flex; flex-direction: column; gap: 12px; }
+    input { padding: 8px 10px; font-size: 16px; border: 1px solid #ccc; border-radius: 6px; }
+    button { padding: 10px; font-size: 16px; background: #11111E; color: white; border: 0; border-radius: 6px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <h1>02 · addEventListener</h1>
+  <p>Mismo form, pero ahora JS ESCUCHA el evento <code>submit</code>. Abre la consola y presiona enviar.</p>
+
+  <form id="miForm">
+    <input type="text" id="nombre" placeholder="Tu nombre">
+    <input type="text" id="email" placeholder="tucorreo@mail.com">
+    <button type="submit">Enviar</button>
+  </form>
+
+  <script src="./02-addEventListener.js"></script>
+</body>
+</html>
